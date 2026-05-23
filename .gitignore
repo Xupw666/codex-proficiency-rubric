@@ -1,0 +1,10 @@
+# Local scan output
+result.json
+*.result.json
+
+# OS noise
+.DS_Store
+
+# Local caches
+.cache/
+__pycache__/

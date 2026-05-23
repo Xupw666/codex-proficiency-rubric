@@ -40,7 +40,7 @@ cat /tmp/result.json
   "dimension_suggestions": {
     "B": 2,
     "C": 2,
-    "F": 2,
+    "F": 4,
     "G": 3
   }
 }

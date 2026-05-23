@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+coverage/
+.coverage
+.env
+.env.local
+*.pem
+*.key
+*.log
+.cache/
+.DS_Store
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.zip
